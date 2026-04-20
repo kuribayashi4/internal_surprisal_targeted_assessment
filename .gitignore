@@ -1,3 +1,6 @@
+data/all.txt
+data/SPR_allconditions_preprocessed.csv
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
