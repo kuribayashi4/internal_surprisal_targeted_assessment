@@ -15,6 +15,13 @@ To browse the main reproduced figures and analyses, open:
 
 ## Reproduction from Scratch
 
+### Environment
+```bash
+python==3.11.10
+pip install -r requirements.txt
+```
+
+
 ### 1. Configure paths and credentials
 
 Edit: `src/config.py` based on your environment
